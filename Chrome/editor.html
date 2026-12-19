@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><title>Quill</title>
+<style>
+body{width:364px;margin:0;padding:20px;color:#183c36;background:#f4f7f5;font:14px Segoe UI,sans-serif}b{font: bold 30px Georgia}label{float:right;margin-top:10px}textarea,input,button,select{font:inherit;border:1px solid #c9d9d4;border-radius:9px;padding:9px;background:white;color:inherit}textarea{width:100%;box-sizing:border-box;margin:14px 0 6px;resize:vertical;line-height:1.55;height:142px;font-size:16px}button{cursor:pointer}button:hover{border-color:#106657}#fix,#ai{background:#106657;color:white}#list{max-height:138px;overflow:auto}#list button{width:100%;text-align:left;margin:3px 0}details,p{margin:12px 0}summary{cursor:pointer}small{display:block;margin:8px 0}#key{width:90%;margin-bottom:6px}
+</style>
+<label><input type=checkbox id=live> Live checks</label><b>Quill</b>
+<textarea id=draft placeholder="Paste or type here to review your writing…" lang=en spellcheck=true></textarea>
+<button id=fix>Fix all</button> <button id=undo>Undo</button> <button id=copy>Copy</button> <button id=sample>Example</button>
+<p id=status role=status></p><div id=list></div>
+<details><summary>AI review · OpenRouter</summary>
+<small>Sending shares this draft with OpenRouter and a free model provider. Your key lasts for this browser session. Results replace this draft only. Use Undo to restore it.</small>
+<input id=key type=password placeholder="OpenRouter API key"><br>
+<select id=mode><option>Proofread</option><option>Make concise</option><option>Make professional</option></select> <button id=ai>Send draft</button> <button id=forget>Forget key</button></details>
+<small>Copy your draft before closing this popup.</small>
+<script src=rules.js></script><script src=check.js></script><script src=editor.js></script>
