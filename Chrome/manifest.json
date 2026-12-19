@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Quill • Writing assistant",
+  "version": "1.0.0",
+  "description": "Review English grammar as you type. Optional AI proofreading from the toolbar.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://openrouter.ai/*"
+  ],
+  "action": {
+    "default_popup": "editor.html",
+    "default_title": "Quill"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "js": [
+        "rules.js",
+        "check.js",
+        "inline.js"
+      ]
+    }
+  ]
+}
