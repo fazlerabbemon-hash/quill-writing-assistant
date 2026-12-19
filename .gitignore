@@ -1,0 +1,15 @@
+# Build artifacts
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+node_modules/
+*.zip
+
+# Credentials and local configuration
+.env
+.env.*
+*.local
+*.key
+*.pem
